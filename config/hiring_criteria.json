@@ -1,0 +1,7 @@
+{
+  "required_skills": ["Python", "Data Science"],
+  "cgpa_weight": 3,
+  "project_weight": 2,
+  "skill_weight": 5,
+  "min_cgpa": 8
+}
